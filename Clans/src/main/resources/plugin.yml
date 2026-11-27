@@ -1,0 +1,24 @@
+name: Clans
+version: 1.0.0
+main: dev.clans.ClansPlugin
+api-version: '1.21'
+description: Кланы до 5 человек, приглашает только создатель, свои не бьют друг друга.
+commands:
+  create:
+    description: Создать клан
+    usage: /create <название>
+  invite:
+    description: Пригласить игрока в клан (только создатель)
+    usage: /invite <ник>
+  accept:
+    description: Принять приглашение в клан
+    usage: /accept [название клана]
+  leave:
+    description: Выйти из клана (если выходит создатель, клан распускается)
+    usage: /leave
+  delete:
+    description: Удалить клан (только создатель)
+    usage: /delete <название клана>
+  cc:
+    description: Написать в клан-чат
+    usage: /cc <сообщение>
